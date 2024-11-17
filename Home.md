@@ -1,9 +1,3 @@
-Jistě! Zde vám poskytuji veškerý zdrojový kód projektu "CoNeřekli" v jednom celku. Můžete jej zkopírovat a nahrát na GitHub podle potřeby.
-
----
-
-### **Kompletní zdrojový kód pro Google Chrome rozšíření "CoNeřekli"**
-
 **Struktura projektu:**
 
 ```
